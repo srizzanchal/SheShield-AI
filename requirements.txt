@@ -5,3 +5,4 @@ numpy>=1.24.0
 scikit-learn>=1.2.0
 joblib>=1.2.0
 mysql-connector-python>=8.0.0
+gunicorn
