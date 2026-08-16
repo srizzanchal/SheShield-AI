@@ -1,7 +1,8 @@
 
 # SheShield AI 🛡️
 
-AI-powered women safety platform designed to help users assess area safety and identify potential risk factors.
+Built an AI-powered women safety platform to predict area safety and identify potential risk factors.
+Implemented safety scoring, area comparison, analytics dashboard, safety map and emergency SOS features.
 
 ## Features
 - AI-based safety score
